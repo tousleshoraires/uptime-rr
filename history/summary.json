@@ -10,10 +10,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 216,
-    "timeDay": 183,
-    "timeWeek": 196,
-    "timeMonth": 230,
+    "time": 215,
+    "timeDay": 213,
+    "timeWeek": 198,
+    "timeMonth": 220,
     "timeYear": 210,
     "dailyMinutesDown": {}
   },
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
-    "time": 470,
-    "timeDay": 469,
-    "timeWeek": 522,
+    "time": 469,
+    "timeDay": 487,
+    "timeWeek": 519,
     "timeMonth": 515,
-    "timeYear": 477,
+    "timeYear": 476,
     "dailyMinutesDown": {
       "2026-01-15": 133,
       "2026-03-26": 106,
@@ -48,13 +48,13 @@
     "uptime": "99.51%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.59%",
+    "uptimeMonth": "98.91%",
     "uptimeYear": "97.43%",
     "time": 803,
-    "timeDay": 1339,
-    "timeWeek": 1299,
-    "timeMonth": 1213,
-    "timeYear": 820,
+    "timeDay": 1464,
+    "timeWeek": 1311,
+    "timeMonth": 1229,
+    "timeYear": 822,
     "dailyMinutesDown": {
       "2026-06-01": 130,
       "2026-06-04": 622,
@@ -126,11 +126,11 @@
     "uptime": "0.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "50.53%",
+    "uptimeMonth": "57.18%",
     "uptimeYear": "0.00%",
-    "time": 546,
-    "timeDay": 471,
-    "timeWeek": 498,
+    "time": 545,
+    "timeDay": 463,
+    "timeWeek": 493,
     "timeMonth": 475,
     "timeYear": 475,
     "dailyMinutesDown": {
@@ -476,8 +476,7 @@
       "2025-12-03": 1440,
       "2025-12-02": 1440,
       "2025-12-01": 1440,
-      "2025-11-30": 1440,
-      "2025-11-29": 1440
+      "2025-11-30": 1440
     }
   },
   {
@@ -486,15 +485,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/tkg3.reinerouge.fr.ico",
     "slug": "tracking-europe-3",
     "status": "up",
-    "uptime": "74.92%",
+    "uptime": "74.93%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "75.29%",
-    "uptimeYear": "6.43%",
+    "uptimeMonth": "78.46%",
+    "uptimeYear": "6.70%",
     "time": 424,
-    "timeDay": 467,
-    "timeWeek": 556,
-    "timeMonth": 468,
+    "timeDay": 460,
+    "timeWeek": 560,
+    "timeMonth": 470,
     "timeYear": 424,
     "dailyMinutesDown": {
       "2026-11-04": 1102,
@@ -836,8 +835,7 @@
       "2025-12-03": 1440,
       "2025-12-02": 1440,
       "2025-12-01": 1440,
-      "2025-11-30": 1440,
-      "2025-11-29": 1440
+      "2025-11-30": 1440
     }
   },
   {
@@ -846,16 +844,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/tkg4.reinerouge.fr.ico",
     "slug": "tracking-europe-4",
     "status": "up",
-    "uptime": "74.94%",
+    "uptime": "74.95%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "76.31%",
-    "uptimeYear": "6.52%",
-    "time": 448,
-    "timeDay": 464,
-    "timeWeek": 448,
-    "timeMonth": 448,
-    "timeYear": 448,
+    "uptimeMonth": "79.48%",
+    "uptimeYear": "6.78%",
+    "time": 449,
+    "timeDay": 476,
+    "timeWeek": 455,
+    "timeMonth": 449,
+    "timeYear": 449,
     "dailyMinutesDown": {
       "2026-11-04": 656,
       "2026-11-03": 1440,
@@ -1196,8 +1194,7 @@
       "2025-12-03": 1440,
       "2025-12-02": 1440,
       "2025-12-01": 1440,
-      "2025-11-30": 1440,
-      "2025-11-29": 1440
+      "2025-11-30": 1440
     }
   },
   {
@@ -1206,16 +1203,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/tkg6.reinerouge.fr.ico",
     "slug": "tracking-europe-6",
     "status": "up",
-    "uptime": "74.94%",
+    "uptime": "74.95%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "76.31%",
-    "uptimeYear": "6.52%",
-    "time": 451,
-    "timeDay": 465,
-    "timeWeek": 462,
-    "timeMonth": 451,
-    "timeYear": 451,
+    "uptimeMonth": "79.48%",
+    "uptimeYear": "6.78%",
+    "time": 452,
+    "timeDay": 466,
+    "timeWeek": 468,
+    "timeMonth": 452,
+    "timeYear": 452,
     "dailyMinutesDown": {
       "2026-11-04": 656,
       "2026-11-03": 1440,
@@ -1556,8 +1553,7 @@
       "2025-12-03": 1440,
       "2025-12-02": 1440,
       "2025-12-01": 1440,
-      "2025-11-30": 1440,
-      "2025-11-29": 1440
+      "2025-11-30": 1440
     }
   }
 ]
