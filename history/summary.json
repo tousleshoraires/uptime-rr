@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 216,
-    "timeDay": 288,
-    "timeWeek": 242,
-    "timeMonth": 225,
-    "timeYear": 212,
+    "timeDay": 223,
+    "timeWeek": 248,
+    "timeMonth": 221,
+    "timeYear": 213,
     "dailyMinutesDown": {}
   },
   {
@@ -29,9 +29,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
     "time": 472,
-    "timeDay": 510,
-    "timeWeek": 519,
-    "timeMonth": 508,
+    "timeDay": 339,
+    "timeWeek": 476,
+    "timeMonth": 498,
     "timeYear": 479,
     "dailyMinutesDown": {
       "2026-01-15": 133,
@@ -51,10 +51,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.43%",
     "time": 828,
-    "timeDay": 1153,
-    "timeWeek": 1621,
-    "timeMonth": 1329,
-    "timeYear": 849,
+    "timeDay": 1025,
+    "timeWeek": 1443,
+    "timeMonth": 1323,
+    "timeYear": 851,
     "dailyMinutesDown": {
       "2026-06-01": 130,
       "2026-06-04": 622,
@@ -128,11 +128,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "0.00%",
-    "time": 540,
-    "timeDay": 500,
-    "timeWeek": 516,
-    "timeMonth": 472,
-    "timeYear": 472,
+    "time": 539,
+    "timeDay": 356,
+    "timeWeek": 477,
+    "timeMonth": 462,
+    "timeYear": 469,
     "dailyMinutesDown": {
       "2026-11-07": 732,
       "2026-11-06": 1440,
@@ -463,8 +463,7 @@
       "2025-12-16": 1440,
       "2025-12-15": 1440,
       "2025-12-14": 1440,
-      "2025-12-13": 1440,
-      "2025-12-12": 1440
+      "2025-12-13": 1440
     }
   },
   {
@@ -473,16 +472,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/tkg3.reinerouge.fr.ico",
     "slug": "tracking-europe-3",
     "status": "up",
-    "uptime": "75.09%",
+    "uptime": "75.11%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "10.08%",
-    "time": 425,
-    "timeDay": 461,
+    "uptimeYear": "10.35%",
+    "time": 426,
+    "timeDay": 465,
     "timeWeek": 471,
-    "timeMonth": 466,
-    "timeYear": 425,
+    "timeMonth": 465,
+    "timeYear": 426,
     "dailyMinutesDown": {
       "2026-11-04": 1102,
       "2026-11-03": 1440,
@@ -810,8 +809,7 @@
       "2025-12-16": 1440,
       "2025-12-15": 1440,
       "2025-12-14": 1440,
-      "2025-12-13": 1440,
-      "2025-12-12": 1440
+      "2025-12-13": 1440
     }
   },
   {
@@ -820,16 +818,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/tkg4.reinerouge.fr.ico",
     "slug": "tracking-europe-4",
     "status": "up",
-    "uptime": "75.11%",
+    "uptime": "75.12%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "10.16%",
-    "time": 458,
-    "timeDay": 487,
-    "timeWeek": 525,
-    "timeMonth": 450,
-    "timeYear": 458,
+    "uptimeYear": "10.44%",
+    "time": 456,
+    "timeDay": 357,
+    "timeWeek": 484,
+    "timeMonth": 445,
+    "timeYear": 456,
     "dailyMinutesDown": {
       "2026-11-04": 656,
       "2026-11-03": 1440,
@@ -1157,8 +1155,7 @@
       "2025-12-16": 1440,
       "2025-12-15": 1440,
       "2025-12-14": 1440,
-      "2025-12-13": 1440,
-      "2025-12-12": 1440
+      "2025-12-13": 1440
     }
   },
   {
@@ -1167,16 +1164,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/tkg6.reinerouge.fr.ico",
     "slug": "tracking-europe-6",
     "status": "up",
-    "uptime": "75.11%",
+    "uptime": "75.13%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "10.16%",
-    "time": 449,
-    "timeDay": 453,
+    "uptimeYear": "10.44%",
+    "time": 450,
+    "timeDay": 474,
     "timeWeek": 477,
     "timeMonth": 442,
-    "timeYear": 449,
+    "timeYear": 450,
     "dailyMinutesDown": {
       "2026-11-04": 656,
       "2026-11-03": 1440,
@@ -1504,8 +1501,7 @@
       "2025-12-16": 1440,
       "2025-12-15": 1440,
       "2025-12-14": 1440,
-      "2025-12-13": 1440,
-      "2025-12-12": 1440
+      "2025-12-13": 1440
     }
   }
 ]
