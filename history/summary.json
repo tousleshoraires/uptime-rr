@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 216,
-    "timeDay": 353,
-    "timeWeek": 264,
-    "timeMonth": 237,
+    "timeDay": 116,
+    "timeWeek": 245,
+    "timeMonth": 233,
     "timeYear": 213,
     "dailyMinutesDown": {}
   },
@@ -29,9 +29,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
     "time": 472,
-    "timeDay": 501,
-    "timeWeek": 590,
-    "timeMonth": 526,
+    "timeDay": 362,
+    "timeWeek": 561,
+    "timeMonth": 520,
     "timeYear": 483,
     "dailyMinutesDown": {
       "2026-01-15": 133,
@@ -46,15 +46,15 @@
     "slug": "compte-tlh",
     "status": "up",
     "uptime": "99.49%",
-    "uptimeDay": "52.50%",
+    "uptimeDay": "58.28%",
     "uptimeWeek": "93.21%",
     "uptimeMonth": "98.44%",
     "uptimeYear": "97.33%",
-    "time": 833,
-    "timeDay": 1282,
-    "timeWeek": 1285,
-    "timeMonth": 1372,
-    "timeYear": 866,
+    "time": 834,
+    "timeDay": 1406,
+    "timeWeek": 1258,
+    "timeMonth": 1361,
+    "timeYear": 867,
     "dailyMinutesDown": {
       "2026-06-04": 622,
       "2026-06-03": 40,
@@ -129,10 +129,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "0.00%",
     "time": 539,
-    "timeDay": 536,
-    "timeWeek": 468,
-    "timeMonth": 473,
-    "timeYear": 469,
+    "timeDay": 441,
+    "timeWeek": 465,
+    "timeMonth": 472,
+    "timeYear": 468,
     "dailyMinutesDown": {
       "2026-11-07": 732,
       "2026-11-06": 1440,
@@ -455,8 +455,7 @@
       "2025-12-24": 1440,
       "2025-12-23": 1440,
       "2025-12-22": 1440,
-      "2025-12-21": 1440,
-      "2025-12-20": 1440
+      "2025-12-21": 1440
     }
   },
   {
@@ -469,11 +468,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "12.27%",
+    "uptimeYear": "12.43%",
     "time": 427,
-    "timeDay": 636,
-    "timeWeek": 479,
-    "timeMonth": 486,
+    "timeDay": 448,
+    "timeWeek": 475,
+    "timeMonth": 485,
     "timeYear": 427,
     "dailyMinutesDown": {
       "2026-11-04": 1102,
@@ -794,8 +793,7 @@
       "2025-12-24": 1440,
       "2025-12-23": 1440,
       "2025-12-22": 1440,
-      "2025-12-21": 1440,
-      "2025-12-20": 1440
+      "2025-12-21": 1440
     }
   },
   {
@@ -808,12 +806,12 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "12.36%",
-    "time": 469,
-    "timeDay": 490,
-    "timeWeek": 546,
-    "timeMonth": 480,
-    "timeYear": 469,
+    "uptimeYear": "12.52%",
+    "time": 468,
+    "timeDay": 416,
+    "timeWeek": 530,
+    "timeMonth": 478,
+    "timeYear": 468,
     "dailyMinutesDown": {
       "2026-11-04": 656,
       "2026-11-03": 1440,
@@ -1133,8 +1131,7 @@
       "2025-12-24": 1440,
       "2025-12-23": 1440,
       "2025-12-22": 1440,
-      "2025-12-21": 1440,
-      "2025-12-20": 1440
+      "2025-12-21": 1440
     }
   },
   {
@@ -1143,14 +1140,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/tkg6.reinerouge.fr.ico",
     "slug": "tracking-europe-6",
     "status": "up",
-    "uptime": "75.22%",
+    "uptime": "75.23%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "12.36%",
+    "uptimeYear": "12.52%",
     "time": 452,
-    "timeDay": 479,
-    "timeWeek": 465,
+    "timeDay": 456,
+    "timeWeek": 464,
     "timeMonth": 454,
     "timeYear": 452,
     "dailyMinutesDown": {
@@ -1472,8 +1469,7 @@
       "2025-12-24": 1440,
       "2025-12-23": 1440,
       "2025-12-22": 1440,
-      "2025-12-21": 1440,
-      "2025-12-20": 1440
+      "2025-12-21": 1440
     }
   }
 ]
