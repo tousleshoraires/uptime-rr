@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 216,
-    "timeDay": 116,
-    "timeWeek": 245,
-    "timeMonth": 233,
+    "timeDay": 124,
+    "timeWeek": 234,
+    "timeMonth": 228,
     "timeYear": 213,
     "dailyMinutesDown": {}
   },
@@ -29,9 +29,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
     "time": 472,
-    "timeDay": 362,
-    "timeWeek": 561,
-    "timeMonth": 520,
+    "timeDay": 504,
+    "timeWeek": 562,
+    "timeMonth": 517,
     "timeYear": 483,
     "dailyMinutesDown": {
       "2026-01-15": 133,
@@ -46,15 +46,15 @@
     "slug": "compte-tlh",
     "status": "up",
     "uptime": "99.49%",
-    "uptimeDay": "58.28%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "93.21%",
     "uptimeMonth": "98.44%",
     "uptimeYear": "97.33%",
-    "time": 834,
-    "timeDay": 1406,
-    "timeWeek": 1258,
-    "timeMonth": 1361,
-    "timeYear": 867,
+    "time": 835,
+    "timeDay": 2265,
+    "timeWeek": 1396,
+    "timeMonth": 1382,
+    "timeYear": 871,
     "dailyMinutesDown": {
       "2026-06-04": 622,
       "2026-06-03": 40,
@@ -128,11 +128,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "0.00%",
-    "time": 539,
-    "timeDay": 441,
-    "timeWeek": 465,
-    "timeMonth": 472,
-    "timeYear": 468,
+    "time": 537,
+    "timeDay": 315,
+    "timeWeek": 451,
+    "timeMonth": 470,
+    "timeYear": 465,
     "dailyMinutesDown": {
       "2026-11-07": 732,
       "2026-11-06": 1440,
@@ -454,8 +454,7 @@
       "2025-12-25": 1440,
       "2025-12-24": 1440,
       "2025-12-23": 1440,
-      "2025-12-22": 1440,
-      "2025-12-21": 1440
+      "2025-12-22": 1440
     }
   },
   {
@@ -464,15 +463,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/tkg3.reinerouge.fr.ico",
     "slug": "tracking-europe-3",
     "status": "up",
-    "uptime": "75.20%",
+    "uptime": "75.22%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "12.43%",
+    "uptimeYear": "12.71%",
     "time": 427,
-    "timeDay": 448,
-    "timeWeek": 475,
-    "timeMonth": 485,
+    "timeDay": 452,
+    "timeWeek": 494,
+    "timeMonth": 486,
     "timeYear": 427,
     "dailyMinutesDown": {
       "2026-11-04": 1102,
@@ -792,8 +791,7 @@
       "2025-12-25": 1440,
       "2025-12-24": 1440,
       "2025-12-23": 1440,
-      "2025-12-22": 1440,
-      "2025-12-21": 1440
+      "2025-12-22": 1440
     }
   },
   {
@@ -802,15 +800,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/tkg4.reinerouge.fr.ico",
     "slug": "tracking-europe-4",
     "status": "up",
-    "uptime": "75.22%",
+    "uptime": "75.24%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "12.52%",
+    "uptimeYear": "12.79%",
     "time": 468,
-    "timeDay": 416,
-    "timeWeek": 530,
-    "timeMonth": 478,
+    "timeDay": 456,
+    "timeWeek": 484,
+    "timeMonth": 479,
     "timeYear": 468,
     "dailyMinutesDown": {
       "2026-11-04": 656,
@@ -1130,8 +1128,7 @@
       "2025-12-25": 1440,
       "2025-12-24": 1440,
       "2025-12-23": 1440,
-      "2025-12-22": 1440,
-      "2025-12-21": 1440
+      "2025-12-22": 1440
     }
   },
   {
@@ -1140,16 +1137,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/tkg6.reinerouge.fr.ico",
     "slug": "tracking-europe-6",
     "status": "up",
-    "uptime": "75.23%",
+    "uptime": "75.24%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "12.52%",
-    "time": 452,
-    "timeDay": 456,
-    "timeWeek": 464,
-    "timeMonth": 454,
-    "timeYear": 452,
+    "uptimeYear": "12.79%",
+    "time": 449,
+    "timeDay": 320,
+    "timeWeek": 452,
+    "timeMonth": 452,
+    "timeYear": 449,
     "dailyMinutesDown": {
       "2026-11-04": 656,
       "2026-11-03": 1440,
@@ -1468,8 +1465,7 @@
       "2025-12-25": 1440,
       "2025-12-24": 1440,
       "2025-12-23": 1440,
-      "2025-12-22": 1440,
-      "2025-12-21": 1440
+      "2025-12-22": 1440
     }
   }
 ]
